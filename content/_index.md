@@ -14,7 +14,7 @@ sections:
       # Show a call-to-action button under your biography? (optional)
       button:
         text: Download CV
-        url: uploads/resume.pdf
+        url: uploads/CV_Parente.pdf
       headings:
         about: ''
         education: ''
@@ -84,6 +84,7 @@ sections:
 
 
         **2026**
+        - Invited Talk, Galaxy formation at its peak — Leiden, The Netherlands
         - Cake Talk, DAWN — Copenhagen
         - Exploring the Aromatic Universe in the JWST era — London, Canada
         - Lunch Talk, ESO - Garching, Germany
